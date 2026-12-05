@@ -1,0 +1,5 @@
+MochiTree: MIT (see LICENSE)
+three.js r128: MIT (vendor/THREE-LICENSE.txt)
+canvas-confetti 1.9.3: ISC (vendor/CONFETTI-LICENSE.txt)
+MediaPipe Hands 0.4.1675469240: Apache-2.0 (vendor/mediapipe/LICENSE.txt)
+Sources: npm registry packages three, canvas-confetti, @mediapipe/hands.
